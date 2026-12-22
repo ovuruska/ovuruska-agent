@@ -4,6 +4,11 @@ Custom Hermes Agent configuration for `@TftUstadiBot` on Telegram, alias
 **Sarıların Sülo**. Multi-domain dispatch router + three specialist worker
 profiles backed by their own MCP servers.
 
+## Google sign-in
+
+The Google app named `ovuruska-agent` is a personal tool that uploads its owner's videos to the owner's YouTube channel.
+What it accesses and stores: [privacy policy](PRIVACY.md).
+
 ## What's in here
 
 This repo tracks the configuration overlay that lives at `~/.hermes/`.
